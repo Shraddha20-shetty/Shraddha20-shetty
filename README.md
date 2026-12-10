@@ -1,12 +1,22 @@
-- 👋 Hi, I’m @Shraddha20-shetty
-- 👀 I’m interested in python,java,web development, javascript  
-- 🌱 I’m currently learning java
-- 🚀 About Me (Updated)
-<br>-🔭 Interned at Motion Cut & Next 24 Tech (Python Development)</br>
-<br>-Interned at oasis infobyte (java programming)</br>
-<br>-📚 Learning Java, DSA, and Backend Development</br>
-</br>-💡 Interested in Software Development & Problem-Solving</br>
-<!---
-Shraddha20-shetty/Shraddha20-shetty is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+# 👋 Hi, I'm Shraddha Shetty!
+
+💻 Aspiring Software Developer | Java & Python Enthusiast
+
+I'm passionate about building software, exploring new technologies, and solving problems through code.
+
+### 🚀 About Me
+- 🔭 Completed internships at **Motion Cut** and **Next24Tech** in Python Development.
+- 💼 Completed a Java Programming internship at **Oasis Infobyte**.
+- 🌱 Currently strengthening my skills in **Java, Data Structures & Algorithms, and Backend Development**.
+- 💡 Interested in Software Development, Problem-Solving, and Test Automation.
+- 👀 Exploring Web Development and modern software technologies.
+
+### 🛠️ Areas of Interest
+- Java & Python
+- Data Structures and Algorithms
+- Web Development
+- Backend Development
+- Software Testing & Automation
+
+### 🤝 Let's Connect
+- GitHub: [@Shraddha20-shetty](https://github.com/Shraddha20-shetty)
